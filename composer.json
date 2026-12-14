@@ -11,6 +11,7 @@
     "license": "MIT",
     "require": {
         "php": "^8.3",
+        "onelogin/php-saml": "^4.4.1",
         "sylius/sylius": "~2.0"
     },
     "require-dev": {
@@ -41,8 +42,7 @@
         "symfony/http-client": "^6.4 || ^7.1",
         "symfony/intl": "^6.4 || ^7.1",
         "symfony/web-profiler-bundle": "^6.4 || ^7.1",
-        "symfony/webpack-encore-bundle": "^2.2",
-        "onelogin/php-saml": "^4.2"
+        "symfony/webpack-encore-bundle": "^2.2"
     },
     "config": {
         "sort-packages": true,

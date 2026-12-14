@@ -14,7 +14,6 @@ This plugin allow your admin users to sign in with SAML providers (Google, Azure
 1. Add the bundle to your `composer.json` file:
  ```bash
     composer require gl-events/sylius-admin-saml-plugin
-    composer require onelogin/php-saml
   ```
 
 2. Add the plugin class to your `config/bundles.php` file:
